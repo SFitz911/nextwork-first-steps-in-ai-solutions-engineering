@@ -1,0 +1,7 @@
+$ /workspace/nextwork-portfolio/.venv/bin/python -m pytest -q -p no:cacheprovider tests && PROVIDER=ollama /workspace/nextwork-portfolio/.venv/bin/python -c "from fastapi.testclient import TestClient; from app.api import app; print(TestClient(app).post('/ask', json={'question':'In one sentence, what is a C4 container diagram?'}).json())"
+
+......                                                                   [100%]
+6 passed in 0.45s
+{'answer': "A C4 container diagram is a simplified visual representation of a container's components, showing dependencies and relationships between them.", 'provider': 'ollama'}
+
+[exit code 0]
